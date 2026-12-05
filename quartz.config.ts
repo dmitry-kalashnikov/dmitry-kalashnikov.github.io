@@ -10,12 +10,13 @@ const config: QuartzConfig = {
   configuration: {
     pageTitle: "Блог Дмитрия Калашникова",
     pageTitleSuffix: "",
+    author: "Дмитрий Калашников",
     enableSPA: true,
     enablePopovers: true,
     analytics: {
       provider: "plausible",
     },
-    locale: "en-US",
+    locale: "ru-RU",
     baseUrl: "dmitrykalashnikov.ru",
     ignorePatterns: ["private", "templates", ".obsidian"],
     defaultDateType: "modified",
@@ -84,6 +85,7 @@ const config: QuartzConfig = {
         enableSiteMap: true,
         enableRSS: true,
       }),
+      Plugin.LLMsTxt(),
       Plugin.Assets(),
       Plugin.Static(),
       Plugin.Favicon(),
