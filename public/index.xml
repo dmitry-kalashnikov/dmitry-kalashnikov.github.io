@@ -1,28 +1,70 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <rss version="2.0">
     <channel>
-      <title>Quartz 4</title>
-      <link>https://quartz.jzhao.xyz</link>
-      <description>Last 10 notes on Quartz 4</description>
+      <title>Блог Дмитрия Калашникова</title>
+      <link>https://dmitrykalashnikov.ru</link>
+      <description>Последние 10 заметок on Блог Дмитрия Калашникова</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
-    <title>Как всё устроено</title>
-    <link>https://quartz.jzhao.xyz/%D0%9A%D0%B0%D0%BA-%D0%B2%D1%81%D1%91-%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BD%D0%BE</link>
-    <guid>https://quartz.jzhao.xyz/%D0%9A%D0%B0%D0%BA-%D0%B2%D1%81%D1%91-%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BD%D0%BE</guid>
-    <description><![CDATA[ – github.com/dmitry-kalashnikov/blog Команда синхронизации: npx.cmd quartz sync. ]]></description>
-    <pubDate>Wed, 04 Mar 2026 05:09:28 GMT</pubDate>
+    <title>Тезисы, аргументы и споры из беседы Дваркеша Пателя с Эге Эрдилом (исследователь Google DeepMind) и Дэниелом Кокотайло</title>
+    <link>https://dmitrykalashnikov.ru/%D0%A4%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84%D0%B8%D1%8F/%D0%A2%D0%B5%D0%B7%D0%B8%D1%81%D1%8B,-%D0%B0%D1%80%D0%B3%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B-%D0%B8-%D1%81%D0%BF%D0%BE%D1%80%D1%8B-%D0%B8%D0%B7-%D0%B1%D0%B5%D1%81%D0%B5%D0%B4%D1%8B-%D0%94%D0%B2%D0%B0%D1%80%D0%BA%D0%B5%D1%88%D0%B0-%D0%9F%D0%B0%D1%82%D0%B5%D0%BB%D1%8F-%D1%81-%D0%AD%D0%B3%D0%B5-%D0%AD%D1%80%D0%B4%D0%B8%D0%BB%D0%BE%D0%BC-(%D0%B8%D1%81%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C-Google-DeepMind)-%D0%B8-%D0%94%D1%8D%D0%BD%D0%B8%D0%B5%D0%BB%D0%BE%D0%BC-%D0%9A%D0%BE%D0%BA%D0%BE%D1%82%D0%B0%D0%B9%D0%BB%D0%BE</link>
+    <guid>https://dmitrykalashnikov.ru/%D0%A4%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84%D0%B8%D1%8F/%D0%A2%D0%B5%D0%B7%D0%B8%D1%81%D1%8B,-%D0%B0%D1%80%D0%B3%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B-%D0%B8-%D1%81%D0%BF%D0%BE%D1%80%D1%8B-%D0%B8%D0%B7-%D0%B1%D0%B5%D1%81%D0%B5%D0%B4%D1%8B-%D0%94%D0%B2%D0%B0%D1%80%D0%BA%D0%B5%D1%88%D0%B0-%D0%9F%D0%B0%D1%82%D0%B5%D0%BB%D1%8F-%D1%81-%D0%AD%D0%B3%D0%B5-%D0%AD%D1%80%D0%B4%D0%B8%D0%BB%D0%BE%D0%BC-(%D0%B8%D1%81%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C-Google-DeepMind)-%D0%B8-%D0%94%D1%8D%D0%BD%D0%B8%D0%B5%D0%BB%D0%BE%D0%BC-%D0%9A%D0%BE%D0%BA%D0%BE%D1%82%D0%B0%D0%B9%D0%BB%D0%BE</guid>
+    <description><![CDATA[ Ключевые тезисы беседы Дваркеша Пателя с Эге Эрдилом и Дэниелом Кокотайло: сроки интеллектуального взрыва, рекурсивное самоулучшение AI, пауза в разработке и риски. ]]></description>
+    <pubDate>Sat, 05 Dec 2026 17:50:31 GMT</pubDate>
   </item><item>
-    <title>Первая заметка</title>
-    <link>https://quartz.jzhao.xyz/%D0%9F%D0%B5%D1%80%D0%B2%D0%B0%D1%8F-%D0%B7%D0%B0%D0%BC%D0%B5%D1%82%D0%BA%D0%B0</link>
-    <guid>https://quartz.jzhao.xyz/%D0%9F%D0%B5%D1%80%D0%B2%D0%B0%D1%8F-%D0%B7%D0%B0%D0%BC%D0%B5%D1%82%D0%BA%D0%B0</guid>
-    <description><![CDATA[ Здесь я буду делиться своими весьма тривиальными мыслями. ]]></description>
-    <pubDate>Wed, 04 Mar 2026 04:42:26 GMT</pubDate>
+    <title>20 советов менеджеру проектов</title>
+    <link>https://dmitrykalashnikov.ru/%D0%9F%D1%80%D0%B5%D0%B4%D0%BF%D1%80%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%BE/20-%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D0%BE%D0%B2-%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%D1%83-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BE%D0%B2</link>
+    <guid>https://dmitrykalashnikov.ru/%D0%9F%D1%80%D0%B5%D0%B4%D0%BF%D1%80%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%BE/20-%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D0%BE%D0%B2-%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%D1%83-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BE%D0%B2</guid>
+    <description><![CDATA[ 20 практических правил управления проектами: первое демо, фиксация договорённостей, закон 90/10, работа с ожиданиями заказчика и защита от раздувания рамок. ]]></description>
+    <pubDate>Sat, 05 Dec 2026 17:13:18 GMT</pubDate>
+  </item><item>
+    <title>Концепция Хартленда</title>
+    <link>https://dmitrykalashnikov.ru/%D0%A4%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84%D0%B8%D1%8F/%D0%9A%D0%BE%D0%BD%D1%86%D0%B5%D0%BF%D1%86%D0%B8%D1%8F-%D0%A5%D0%B0%D1%80%D1%82%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0</link>
+    <guid>https://dmitrykalashnikov.ru/%D0%A4%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84%D0%B8%D1%8F/%D0%9A%D0%BE%D0%BD%D1%86%D0%B5%D0%BF%D1%86%D0%B8%D1%8F-%D0%A5%D0%B0%D1%80%D1%82%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0</guid>
+    <description><![CDATA[ Разбор России через концепцию Хартленда Маккиндера: география, экономика выживания и государство как военная корпорация по удержанию периметра. ]]></description>
+    <pubDate>Sat, 05 Dec 2026 17:13:18 GMT</pubDate>
+  </item><item>
+    <title>Грядущий Великий Переход v 2.0 (The Coming Great Transition)</title>
+    <link>https://dmitrykalashnikov.ru/%D0%A4%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84%D0%B8%D1%8F/%D0%93%D1%80%D1%8F%D0%B4%D1%83%D1%89%D0%B8%D0%B9-%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B8%D0%B9-%D0%9F%D0%B5%D1%80%D0%B5%D1%85%D0%BE%D0%B4-v-2.0-(The-Coming-Great-Transition)</link>
+    <guid>https://dmitrykalashnikov.ru/%D0%A4%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84%D0%B8%D1%8F/%D0%93%D1%80%D1%8F%D0%B4%D1%83%D1%89%D0%B8%D0%B9-%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B8%D0%B9-%D0%9F%D0%B5%D1%80%D0%B5%D1%85%D0%BE%D0%B4-v-2.0-(The-Coming-Great-Transition)</guid>
+    <description><![CDATA[ перевод статьи The Coming Great Transition ]]></description>
+    <pubDate>Mon, 16 Mar 2026 17:04:01 GMT</pubDate>
   </item><item>
     <title>Добро пожаловать в мой блог</title>
-    <link>https://quartz.jzhao.xyz/</link>
-    <guid>https://quartz.jzhao.xyz/</guid>
-    <description><![CDATA[ Привет! Это мой новый блог на Quartz. ]]></description>
-    <pubDate>Wed, 23 Aug 2023 19:09:04 GMT</pubDate>
+    <link>https://dmitrykalashnikov.ru/</link>
+    <guid>https://dmitrykalashnikov.ru/</guid>
+    <description><![CDATA[ Привет! Я Дмитрий Калашников. Предприниматель, трекер, немного музыкант и просто человек с чувством самоиронии. ]]></description>
+    <pubDate>Mon, 09 Mar 2026 17:49:31 GMT</pubDate>
+  </item><item>
+    <title>Частые ошибки стартапов</title>
+    <link>https://dmitrykalashnikov.ru/%D0%9F%D1%80%D0%B5%D0%B4%D0%BF%D1%80%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%BE/%D0%A7%D0%B0%D1%81%D1%82%D1%8B%D0%B5-%D0%BE%D1%88%D0%B8%D0%B1%D0%BA%D0%B8-%D1%81%D1%82%D0%B0%D1%80%D1%82%D0%B0%D0%BF%D0%BE%D0%B2</link>
+    <guid>https://dmitrykalashnikov.ru/%D0%9F%D1%80%D0%B5%D0%B4%D0%BF%D1%80%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%BE/%D0%A7%D0%B0%D1%81%D1%82%D1%8B%D0%B5-%D0%BE%D1%88%D0%B8%D0%B1%D0%BA%D0%B8-%D1%81%D1%82%D0%B0%D1%80%D1%82%D0%B0%D0%BF%D0%BE%D0%B2</guid>
+    <description><![CDATA[ Статистика топ-10 причин провала стартапов и практические выводы: MVP до кода, ранняя юнит-экономика, контроль расходов и Product-Market Fit. ]]></description>
+    <pubDate>Mon, 09 Mar 2026 17:49:31 GMT</pubDate>
+  </item><item>
+    <title>Хакерство как высшая форма созидания</title>
+    <link>https://dmitrykalashnikov.ru/%D0%A4%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84%D0%B8%D1%8F/%D0%A5%D0%B0%D0%BA%D0%B5%D1%80%D1%81%D1%82%D0%B2%D0%BE-%D0%BA%D0%B0%D0%BA-%D0%B2%D1%8B%D1%81%D1%88%D0%B0%D1%8F-%D1%84%D0%BE%D1%80%D0%BC%D0%B0-%D1%81%D0%BE%D0%B7%D0%B8%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F</link>
+    <guid>https://dmitrykalashnikov.ru/%D0%A4%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84%D0%B8%D1%8F/%D0%A5%D0%B0%D0%BA%D0%B5%D1%80%D1%81%D1%82%D0%B2%D0%BE-%D0%BA%D0%B0%D0%BA-%D0%B2%D1%8B%D1%81%D1%88%D0%B0%D1%8F-%D1%84%D0%BE%D1%80%D0%BC%D0%B0-%D1%81%D0%BE%D0%B7%D0%B8%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F</guid>
+    <description><![CDATA[ Хакерство как род творчества наравне с живописью и архитектурой: метод эскизов, обучение через практику и разрыв между наукой и программированием. ]]></description>
+    <pubDate>Mon, 09 Mar 2026 17:49:31 GMT</pubDate>
+  </item><item>
+    <title>Эпоха перемен (из лекции Шумского)</title>
+    <link>https://dmitrykalashnikov.ru/%D0%A4%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84%D0%B8%D1%8F/%D0%AD%D0%BF%D0%BE%D1%85%D0%B0-%D0%BF%D0%B5%D1%80%D0%B5%D0%BC%D0%B5%D0%BD-(%D0%B8%D0%B7-%D0%BB%D0%B5%D0%BA%D1%86%D0%B8%D0%B8-%D0%A8%D1%83%D0%BC%D1%81%D0%BA%D0%BE%D0%B3%D0%BE)</link>
+    <guid>https://dmitrykalashnikov.ru/%D0%A4%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84%D0%B8%D1%8F/%D0%AD%D0%BF%D0%BE%D1%85%D0%B0-%D0%BF%D0%B5%D1%80%D0%B5%D0%BC%D0%B5%D0%BD-(%D0%B8%D0%B7-%D0%BB%D0%B5%D0%BA%D1%86%D0%B8%D0%B8-%D0%A8%D1%83%D0%BC%D1%81%D0%BA%D0%BE%D0%B3%D0%BE)</guid>
+    <description><![CDATA[ Модель мира через теорию катастроф: фазовые переходы, связь роста населения и накопленных знаний, анатомия технологических укладов. ]]></description>
+    <pubDate>Mon, 09 Mar 2026 17:49:31 GMT</pubDate>
+  </item><item>
+    <title>Против простуды</title>
+    <link>https://dmitrykalashnikov.ru/%D0%97%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D1%8C%D0%B5/%D0%9F%D1%80%D0%BE%D1%82%D0%B8%D0%B2-%D0%BF%D1%80%D0%BE%D1%81%D1%82%D1%83%D0%B4%D1%8B</link>
+    <guid>https://dmitrykalashnikov.ru/%D0%97%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D1%8C%D0%B5/%D0%9F%D1%80%D0%BE%D1%82%D0%B8%D0%B2-%D0%BF%D1%80%D0%BE%D1%81%D1%82%D1%83%D0%B4%D1%8B</guid>
+    <description><![CDATA[ Пошаговый алгоритм при простуде: режим, питьё, климат в комнате, работа с симптомами и разбор препаратов с точки зрения доказательной медицины. ]]></description>
+    <pubDate>Thu, 05 Mar 2026 06:15:33 GMT</pubDate>
+  </item><item>
+    <title>17 уравнений, изменивших мир</title>
+    <link>https://dmitrykalashnikov.ru/%D0%A0%D0%B0%D0%B7%D0%BD%D0%BE%D0%B5/17-%D1%83%D1%80%D0%B0%D0%B2%D0%BD%D0%B5%D0%BD%D0%B8%D0%B9,-%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B8%D0%B2%D1%88%D0%B8%D1%85-%D0%BC%D0%B8%D1%80</link>
+    <guid>https://dmitrykalashnikov.ru/%D0%A0%D0%B0%D0%B7%D0%BD%D0%BE%D0%B5/17-%D1%83%D1%80%D0%B0%D0%B2%D0%BD%D0%B5%D0%BD%D0%B8%D0%B9,-%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B8%D0%B2%D1%88%D0%B8%D1%85-%D0%BC%D0%B8%D1%80</guid>
+    <description><![CDATA[ Подборка из 17 уравнений, которые изменили мир и лежат в основе современной науки и техники. ]]></description>
+    <pubDate>Thu, 05 Mar 2026 06:15:33 GMT</pubDate>
   </item>
     </channel>
   </rss>
